@@ -1,0 +1,9 @@
+python-dotenv 
+supabase 
+google_genai
+python-dateutil
+fastapi
+flask 
+request
+jsonify
+pyjwt
